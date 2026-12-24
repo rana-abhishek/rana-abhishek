@@ -1,57 +1,18 @@
-### Hi there, I'm Abhishek Rana - aka THE_AKR  <img src = "https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width = 30px>
+# Abhishek Rana
 
-## I'm a Believer and Full Stack Web Developer!!
+**Senior AI Frontend Engineer** based in Gurugram / Delhi, India. Senior Software Engineer at BlinkRx (Blink Health), previously at Tata 1MG and Nayan Technologies.
 
-- 🌱 I’m currently learning everything 🤣
-- 🥅 2022 Goals: Contribute to Open Source projects
-- ⚡ Fun fact: I love to swim and play MOBA games
+I have 8+ years of experience building React and Next.js products, real-time interfaces and AI dashboards.
 
+**[abhishekrana.dev](https://abhishekrana.dev)** · [Résumé](https://abhishekrana.dev/resume) · [LinkedIn](https://www.linkedin.com/in/09-07-1996-abhishek-rana/)
 
-### Reach me at:
+## Selected work
 
-[<img align="left" alt="Rana | Linkedin" height="22px" color="blue" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />][linkedin]
-[<img align="left" alt="Rana | Email" height="22px" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />][email]
+- **[Real-time order and warehouse alerts](https://abhishekrana.dev/projects/tata-1mg-sse-notifications)** (Tata 1MG): Server-Sent Events and Redis. Cut order SLA breaches by 20%.
+- **[Google mapping engine for delivery zones](https://abhishekrana.dev/projects/tata-1mg-mapping-engine)** (Tata 1MG): a reusable React package. Led 4 frontend engineers.
+- **[Real-time AI performance dashboards](https://abhishekrana.dev/projects/nayan-ai-dashboards)** (Nayan Technologies): backed by a Node.js API handling 1,000+ AI requests a day.
+- **[Low-code form library and React SEO revamp](https://abhishekrana.dev/projects/tata-1mg-generic-form-and-seo)** (Tata 1MG and Nayan): organic traffic up 25% at Nayan.
 
-<br />
+## Tools I work with
 
-### Languages:
-
-<img align="left" alt="HTML5" height="26px" src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-<img align="left" alt="CSS3" height="26px" src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-<img align="left" alt="JavaScript" height="26px" src="https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E" />
-<img align="left" alt="TypeScript" height="26px" src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" />
-<img align="left" alt="Ruby" height="26px" src="https://img.shields.io/badge/Ruby-CC342D?style=for-the-badge&logo=ruby&logoColor=white" />
-
-<br />
-
-### DataBases
-
-<img align="left" alt="MySQL" height="26px" src="https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white" />
-<img align="left" alt="PSQL" height="26px" src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" />
-<img align="left" alt="MongoDB" height="26px" src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white" />
-
-<br />
-
-### Frameworks
-
-<img align="left" alt="NodeJS" height="26px" src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
-<img align="left" alt="React" height="26px" src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-<img align="left" alt="Angular" height="26px" src="https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white" />
-<img align="left" alt="Ruby on Rails" height="26px" src="https://img.shields.io/badge/Ruby_on_Rails-CC0000?style=for-the-badge&logo=ruby-on-rails&logoColor=white" />
-<img align="left" alt="Sass" height="26px" src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" />
-
-<br />
-
-### Cloud
-
-<img align="left" alt="AWS" height="26px" src="https://img.shields.io/badge/Amazon_AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" />
-<img align="left" alt="Heroku" height="26px" src="https://img.shields.io/badge/Heroku-430098?style=for-the-badge&logo=heroku&logoColor=white" />
-<img align="left" alt="Google Cloud" height="26px" src="https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white" />
-
-
-<br />
-<br />
-
-[linkedin]: https://www.linkedin.com/in/abhishek-rana-823277170/
-[email]: mailto:abhishek971996@gmail.com
-
+React, Next.js, TypeScript, Node.js, Python, Redis, AWS, Docker, Kubernetes, Terraform, GitHub Actions
