@@ -4,7 +4,7 @@
 
 I have 8+ years of experience building React and Next.js products, real-time interfaces and AI dashboards.
 
-**[abhishekrana.dev](https://abhishekrana.dev)** · [Résumé](https://abhishekrana.dev/resume) · [LinkedIn](https://www.linkedin.com/in/09-07-1996-abhishek-rana/)
+**[abhishekrana.dev](https://abhishekrana.dev)** · [Résumé](https://abhishekrana.dev/resume) · [LinkedIn](https://www.linkedin.com/in/09-07-1996-abhishek-rana/) · [hello@abhishekrana.dev](mailto:hello@abhishekrana.dev)
 
 ## Selected work
 
